@@ -1,0 +1,27 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+Training/
+dataset/
+chroma_db/
+reports/checkpoints/
+.vscode/
+.DS_Store
+
+# Model checkpoints
+*.pth
+*.pt
+
+# Local backup files
+app_backup_*.py
+app_before_*.py
+
+
+# Local image artifacts
+*.rgb
+
+# Local dataset split manifest
+reports/dataset_split.csv
